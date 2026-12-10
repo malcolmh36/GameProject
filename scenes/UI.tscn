@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://b0mc1hay5yeyu"]
+
+[ext_resource type="Script" uid="uid://c5wdsou6utxxu" path="res://scripts/UI.gd" id="1_5en4g"]
+[ext_resource type="FontFile" uid="uid://br5ebm1w2tn7" path="res://fonts/Dritch-K7x6W.ttf" id="1_dj8aq"]
+[ext_resource type="FontFile" uid="uid://boxrw6bxal1ix" path="res://fonts/Godofthunder-0WO1P.ttf" id="2_ro3t7"]
+
+[node name="UI" type="CanvasLayer" unique_id=1079028095]
+script = ExtResource("1_5en4g")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2071622886]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -74.0
+offset_right = 74.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="Waves" type="Label" parent="MarginContainer" unique_id=693566189]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dj8aq")
+text = "Wave: 1/15"
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=228178899]
+offset_right = 176.0
+offset_bottom = 40.0
+
+[node name="Currency" type="Label" parent="MarginContainer2" unique_id=505691339]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dj8aq")
+text = "Money: $100"
+
+[node name="MarginContainer3" type="MarginContainer" parent="." unique_id=3650080]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -0.5
+offset_top = 55.0
+offset_right = 0.5
+offset_bottom = 78.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MaxUnitAlert" type="Label" parent="MarginContainer3" unique_id=305371763]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.7534965, 0.21310163, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_ro3t7")
+theme_override_font_sizes/font_size = 40
+text = "Spawn Limit Has Been Reached"
+
+[node name="MarginContainer4" type="MarginContainer" parent="." unique_id=1742276803]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -87.0
+offset_top = -40.0
+offset_right = 87.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="EnemySpawnAlert" type="Label" parent="MarginContainer4" unique_id=1906183420]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dj8aq")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://mm8qsiedv1ck"]
+
+[ext_resource type="Texture2D" uid="uid://fk46d7kaofrq" path="res://images/nihouya.webp" id="1_s1a74"]
+
+[node name="GroundUnit" type="Node2D" unique_id=1622557506]
+position = Vector2(0.99999994, 0)
+scale = Vector2(0.1, 0.1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=65297816]
+position = Vector2(-9.999999, 0)
+texture = ExtResource("1_s1a74")

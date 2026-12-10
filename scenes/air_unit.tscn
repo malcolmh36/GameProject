@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cekjm2uffnwym"]
+
+[ext_resource type="Texture2D" uid="uid://bheefqqgbbnyi" path="res://images/d0c8e1d98d8684b8adf1d4b3f142397a-fairy-folklore-creature.webp" id="1_iegdj"]
+
+[node name="AirUnit" type="Node2D" unique_id=860834790]
+scale = Vector2(0.1, 0.1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1311480701]
+texture = ExtResource("1_iegdj")

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://clivbxu2yexf"]
+
+[ext_resource type="Script" uid="uid://bwydjei8ski3y" path="res://scripts/GameOver.gd" id="1_wqhvx"]
+[ext_resource type="PackedScene" uid="uid://cbk6yt2qsatwl" path="res://scenes/Battlefield.tscn" id="2_tbwuq"]
+[ext_resource type="FontFile" uid="uid://boxrw6bxal1ix" path="res://fonts/Godofthunder-0WO1P.ttf" id="3_tbwuq"]
+
+[node name="Game Over" type="CanvasLayer" unique_id=236336738]
+script = ExtResource("1_wqhvx")
+battlefield_scene = ExtResource("2_tbwuq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=525390643]
+offset_right = 1155.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1352218744]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -258.5
+offset_top = -104.0
+offset_right = 258.5
+offset_bottom = 104.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=660193988]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_tbwuq")
+theme_override_font_sizes/font_size = 160
+text = "FAILED"
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1430625954]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -216.75
+offset_top = -208.0
+offset_right = 216.75
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="MarginContainer2" unique_id=1660843307]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_tbwuq")
+theme_override_font_sizes/font_size = 60
+text = "click to restart"
