@@ -68,3 +68,12 @@ grow_vertical = 0
 [node name="EnemySpawnAlert" type="Label" parent="MarginContainer4" unique_id=1906183420]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_dj8aq")
+
+[node name="Button" type="Button" parent="." unique_id=894926855]
+offset_left = 535.0
+offset_top = 551.0
+offset_right = 625.0
+offset_bottom = 598.0
+text = "Skip Timer"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

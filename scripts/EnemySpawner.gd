@@ -1,7 +1,7 @@
 extends Path2D
 
 var timer = 10
-var countdown_timer = 10
+var countdown_timer = 30
 var spawn_time = 3
 var deplete = 5
 var countdown_finished = false
@@ -27,4 +27,4 @@ func _process(delta: float) -> void:
 func spawn_enemy() -> void:
 	var new_follower = follower.instantiate()
 	add_child(new_follower)
-	new_follower.tree_exiting.connect(hp.decrease_bar.bind(deplete))
+	new_follower.tree_exiting.connect(hp.decrease_health.bind(deplete))
