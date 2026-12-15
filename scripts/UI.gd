@@ -26,8 +26,8 @@ func _on_path_2d_timer_update(countdown_timer: float) -> void:
 	else:
 		spawn_alert_label.add_theme_color_override("font_color", Color.WHITE)
 
-
 func _on_button_pressed() -> void:
-	current_countdown = 0
-	skip_button_pressed.emit()
-	print(current_countdown)
+	current_countdown = 0.0
+	spawn_alert_label.visible = false
+	get_tree().call_group("enemy_spawner", "skip_countdown")
+	print("Button clicked")

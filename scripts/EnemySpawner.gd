@@ -10,6 +10,18 @@ signal timer_update
 
 var follower = preload("res://scenes/EnemyFollower.tscn")
 
+func _ready() -> void:
+	add_to_group("enemy_spawner")
+	
+func skip_countdown() -> void:
+	if countdown_finished:
+		return
+	countdown_timer = 0.0
+	countdown_finished = true
+	timer = spawn_time
+	timer_update.emit(0.0)
+	spawn_enemy()
+	
 func _process(delta: float) -> void:
 	if not countdown_finished:
 		countdown_timer -= delta
@@ -28,3 +40,4 @@ func spawn_enemy() -> void:
 	var new_follower = follower.instantiate()
 	add_child(new_follower)
 	new_follower.tree_exiting.connect(hp.decrease_health.bind(deplete))
+	

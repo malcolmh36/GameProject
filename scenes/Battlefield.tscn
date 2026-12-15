@@ -62,7 +62,7 @@ value = 100.0
 fill_mode = 3
 script = ExtResource("4_lg0bt")
 
-[node name="Path2D" type="Path2D" parent="." unique_id=1594485968]
+[node name="Path2D" type="Path2D" parent="." unique_id=1594485968 groups=["enemy_spawner"]]
 curve = SubResource("Curve2D_88asn")
 script = ExtResource("5_vkx1y")
 
