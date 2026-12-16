@@ -2,6 +2,7 @@ extends CanvasLayer
 
 @onready var warning_label: Label = $MarginContainer3/MaxUnitAlert
 @onready var spawn_alert_label: Label = $MarginContainer4/EnemySpawnAlert
+@onready var skip_countdown_button: Button = $MarginContainer5/SkipCountdown
 signal skip_button_pressed
 
 var current_countdown: float = 0.0
@@ -29,5 +30,6 @@ func _on_path_2d_timer_update(countdown_timer: float) -> void:
 func _on_button_pressed() -> void:
 	current_countdown = 0.0
 	spawn_alert_label.visible = false
+	skip_countdown_button.visible = false
 	get_tree().call_group("enemy_spawner", "skip_countdown")
-	print("Button clicked")
+	

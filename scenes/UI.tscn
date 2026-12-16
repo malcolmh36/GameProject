@@ -69,11 +69,21 @@ grow_vertical = 0
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_dj8aq")
 
-[node name="Button" type="Button" parent="." unique_id=894926855]
-offset_left = 535.0
-offset_top = 551.0
-offset_right = 625.0
-offset_bottom = 598.0
-text = "Skip Timer"
+[node name="MarginContainer5" type="MarginContainer" parent="." unique_id=1841047031]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -67.5
+offset_top = -78.0
+offset_right = 67.5
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 0
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[node name="SkipCountdown" type="Button" parent="MarginContainer5" unique_id=894926855]
+layout_mode = 2
+text = "Skip Countdown"
+
+[connection signal="pressed" from="MarginContainer5/SkipCountdown" to="." method="_on_button_pressed"]

@@ -2,8 +2,20 @@
 
 [ext_resource type="Texture2D" uid="uid://blfnl5cmrw60k" path="res://images/1926277-200.png" id="1_nl8vy"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iwav8"]
+bg_color = Color(0.9744473, 0.3661451, 0.3713505, 1)
+
 [node name="Enemy" type="Node2D" unique_id=307320411]
 scale = Vector2(0.1, 0.1)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2053118456]
 texture = ExtResource("1_nl8vy")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=793932380]
+offset_left = -90.0
+offset_top = -140.0
+offset_right = 77.999985
+offset_bottom = -105.0
+theme_override_constants/outline_size = 5
+theme_override_styles/fill = SubResource("StyleBoxFlat_iwav8")
+value = 100.0
