@@ -2,6 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://fk46d7kaofrq" path="res://images/nihouya.webp" id="1_s1a74"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1a74"]
+bg_color = Color(0.3019608, 0.2509804, 0.23137255, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
 [node name="GroundUnit" type="Node2D" unique_id=1622557506]
 position = Vector2(0.99999994, 0)
 scale = Vector2(0.1, 0.1)
@@ -9,3 +16,16 @@ scale = Vector2(0.1, 0.1)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=65297816]
 position = Vector2(-9.999999, 0)
 texture = ExtResource("1_s1a74")
+
+[node name="EnemyHealth" type="ProgressBar" parent="Sprite2D" unique_id=1283711835]
+offset_left = -79.99999
+offset_top = -439.99997
+offset_right = 87.99999
+offset_bottom = -404.99997
+offset_transform_enabled = true
+offset_transform_scale = Vector2(3, 3)
+theme_override_constants/outline_size = 5
+theme_override_styles/fill = SubResource("StyleBoxFlat_s1a74")
+value = 100.0
+rounded = true
+show_percentage = false

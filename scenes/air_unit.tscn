@@ -2,8 +2,28 @@
 
 [ext_resource type="Texture2D" uid="uid://bheefqqgbbnyi" path="res://images/d0c8e1d98d8684b8adf1d4b3f142397a-fairy-folklore-creature.webp" id="1_iegdj"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iegdj"]
+bg_color = Color(0.86849046, 0.45977688, 0.5000874, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
 [node name="AirUnit" type="Node2D" unique_id=860834790]
 scale = Vector2(0.1, 0.1)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1311480701]
 texture = ExtResource("1_iegdj")
+
+[node name="UnitHealth" type="ProgressBar" parent="Sprite2D" unique_id=2020115432]
+offset_left = -79.99999
+offset_top = -319.99997
+offset_right = 87.99999
+offset_bottom = -284.99997
+offset_transform_enabled = true
+offset_transform_scale = Vector2(3, 3)
+theme_override_constants/outline_size = 5
+theme_override_styles/fill = SubResource("StyleBoxFlat_iegdj")
+value = 100.0
+rounded = true
+show_percentage = false

@@ -5,7 +5,11 @@ var countdown_timer = 30
 var spawn_time = 3
 var deplete = 5
 var countdown_finished = false
+var max_enemies = 20
+var spawned_enemies: Array[Node] = []
+
 signal timer_update
+
 @onready var hp = $"../PlayerBase/ProgressBar"
 
 var follower = preload("res://scenes/EnemyFollower.tscn")
@@ -37,7 +41,10 @@ func _process(delta: float) -> void:
 			timer = spawn_time
 			
 func spawn_enemy() -> void:
+	if spawned_enemies.size() >= max_enemies:
+			return
 	var new_follower = follower.instantiate()
 	add_child(new_follower)
+	spawned_enemies.append(new_follower)
 	new_follower.tree_exiting.connect(hp.decrease_health.bind(deplete))
 	

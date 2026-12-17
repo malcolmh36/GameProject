@@ -91,7 +91,7 @@ shape = SubResource("RectangleShape2D_k6sx8")
 polygon = PackedVector2Array(177, 176, 177, 378, 287, 378, 287, 191, 470, 190, 470, 355, 287, 355, 287, 378, 597, 378, 596, 176)
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="SpawnArea/DarkGreenZone" unique_id=796051170]
-polygon = PackedVector2Array(596, 378, 596, 422, 795, 422, 795, 565, 1038, 565, 1038, 214, 1078, 214, 1078, 122, 1152, 122, 1151, 592, 1152, 651, 377, 649, 377, 378)
+polygon = PackedVector2Array(596, 378, 596, 422, 795, 422, 795, 565, 1038, 565, 1038, 214, 1078, 214, 1078, 122, 1152, 122, 1151, 592, 1152, 651, 376, 651, 377, 378)
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="SpawnArea/DarkGreenZone" unique_id=301084720]
 position = Vector2(256.27277, 509.6883)
