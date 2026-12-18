@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://fk46d7kaofrq" path="res://images/nihouya.webp" id="1_s1a74"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyea"]
+size = Vector2(870.0001, 700.0001)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1a74"]
 bg_color = Color(0.3019608, 0.2509804, 0.23137255, 1)
 corner_radius_top_left = 6
@@ -9,15 +12,24 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[node name="GroundUnit" type="Node2D" unique_id=1622557506]
-position = Vector2(0.99999994, 0)
+[node name="GroundUnit" type="Node2D" unique_id=745365716]
 scale = Vector2(0.1, 0.1)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=65297816]
 position = Vector2(-9.999999, 0)
 texture = ExtResource("1_s1a74")
 
-[node name="EnemyHealth" type="ProgressBar" parent="Sprite2D" unique_id=1283711835]
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=938274554]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=900913574]
+position = Vector2(15.000019, 1.9073488e-05)
+shape = SubResource("RectangleShape2D_tgyea")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Sprite2D/Area2D" unique_id=721554163]
+polygon = PackedVector2Array(340.00003, -350.00003, 410.00003, -430.00003, 420.00003, -420.00003, 420.00003, -350.00003)
+
+[node name="UnitHealth" type="ProgressBar" parent="Sprite2D" unique_id=1283711835]
 offset_left = -79.99999
 offset_top = -439.99997
 offset_right = 87.99999

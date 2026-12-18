@@ -9,6 +9,9 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyea"]
+size = Vector2(100.00003, 200)
+
 [node name="Enemy" type="Node2D" unique_id=307320411]
 scale = Vector2(0.1, 0.1)
 
@@ -27,3 +30,11 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_55jtl")
 value = 100.0
 rounded = true
 show_percentage = false
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=1788566230]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=1287047454]
+position = Vector2(1.4305107e-06, -1.370906e-05)
+scale = Vector2(0.99999964, 0.99999964)
+shape = SubResource("RectangleShape2D_tgyea")

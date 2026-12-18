@@ -9,6 +9,9 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyea"]
+size = Vector2(410, 480)
+
 [node name="AirUnit" type="Node2D" unique_id=860834790]
 scale = Vector2(0.1, 0.1)
 
@@ -27,3 +30,10 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_iegdj")
 value = 100.0
 rounded = true
 show_percentage = false
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=867322449]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=717849830]
+position = Vector2(-4.999999, 2.8610224e-05)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_tgyea")
