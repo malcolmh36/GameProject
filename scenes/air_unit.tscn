@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://cekjm2uffnwym"]
 
+[ext_resource type="Script" uid="uid://cxdef3hkv3663" path="res://scripts/AirUnit.gd" id="1_1rmq0"]
 [ext_resource type="Texture2D" uid="uid://bheefqqgbbnyi" path="res://images/d0c8e1d98d8684b8adf1d4b3f142397a-fairy-folklore-creature.webp" id="1_iegdj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyea"]
+size = Vector2(410, 480)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iegdj"]
 bg_color = Color(0.86849046, 0.45977688, 0.5000874, 1)
@@ -9,14 +13,23 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyea"]
-size = Vector2(410, 480)
+[sub_resource type="CircleShape2D" id="CircleShape2D_tgyea"]
+radius = 1600.0
 
 [node name="AirUnit" type="Node2D" unique_id=860834790]
 scale = Vector2(0.1, 0.1)
+script = ExtResource("1_1rmq0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1311480701]
 texture = ExtResource("1_iegdj")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=867322449]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=717849830]
+position = Vector2(-4.999999, 2.8610224e-05)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_tgyea")
 
 [node name="UnitHealth" type="ProgressBar" parent="Sprite2D" unique_id=2020115432]
 offset_left = -79.99999
@@ -31,9 +44,9 @@ value = 100.0
 rounded = true
 show_percentage = false
 
-[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=867322449]
+[node name="DetectionRange" type="Area2D" parent="Sprite2D" unique_id=618970939]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=717849830]
-position = Vector2(-4.999999, 2.8610224e-05)
-scale = Vector2(0.9999998, 0.9999998)
-shape = SubResource("RectangleShape2D_tgyea")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/DetectionRange" unique_id=1093933257]
+shape = SubResource("CircleShape2D_tgyea")
+
+[connection signal="body_entered" from="Sprite2D/DetectionRange" to="." method="_on_detection_range_body_entered"]

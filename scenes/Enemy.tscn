@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://rxvt7fnsi0ex"]
 
+[ext_resource type="Script" uid="uid://ux5bx7spyv8j" path="res://scenes/Enemy.gd" id="1_55jtl"]
 [ext_resource type="Texture2D" uid="uid://blfnl5cmrw60k" path="res://images/1926277-200.png" id="1_nl8vy"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55jtl"]
@@ -14,6 +15,7 @@ size = Vector2(100.00003, 200)
 
 [node name="Enemy" type="Node2D" unique_id=307320411]
 scale = Vector2(0.1, 0.1)
+script = ExtResource("1_55jtl")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2053118456]
 texture = ExtResource("1_nl8vy")
