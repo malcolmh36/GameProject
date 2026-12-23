@@ -2,8 +2,9 @@ extends Node2D
 
 @export var max_health: int = 100
 var health: int
+var tower_hp
 
-@onready var progress_bar: ProgressBar = $Sprite2D/EnemyHealth
+@onready var progress_bar: ProgressBar = $EnemyHealth
 
 func _ready() -> void:
 	health = max_health

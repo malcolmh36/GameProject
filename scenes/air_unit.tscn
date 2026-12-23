@@ -44,9 +44,9 @@ value = 100.0
 rounded = true
 show_percentage = false
 
-[node name="DetectionRange" type="Area2D" parent="Sprite2D" unique_id=618970939]
+[node name="DetectionRange" type="Area2D" parent="Sprite2D" unique_id=618970939 groups=["enemies"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/DetectionRange" unique_id=1093933257]
 shape = SubResource("CircleShape2D_tgyea")
 
-[connection signal="body_entered" from="Sprite2D/DetectionRange" to="." method="_on_detection_range_body_entered"]
+[connection signal="area_entered" from="Sprite2D/DetectionRange" to="." method="_on_detection_range_area_entered"]

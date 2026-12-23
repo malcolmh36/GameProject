@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://dgr3vc5h54yw6" path="res://scripts/EnemyPathFollower.gd" id="1_e68nr"]
 [ext_resource type="PackedScene" uid="uid://rxvt7fnsi0ex" path="res://scenes/Enemy.tscn" id="2_308vp"]
 
-[node name="PathFollow2D" type="PathFollow2D" unique_id=216183869]
+[node name="PathFollow2D" type="PathFollow2D" unique_id=216183869 groups=["enemies"]]
 position = Vector2(172, 634)
 rotation = -0.015542789
 rotates = false
 loop = false
 script = ExtResource("1_e68nr")
 
-[node name="Enemy" parent="." unique_id=307320411 instance=ExtResource("2_308vp")]
+[node name="Enemy" parent="." unique_id=307320411 groups=["enemies"] instance=ExtResource("2_308vp")]

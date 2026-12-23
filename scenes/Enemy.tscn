@@ -20,11 +20,11 @@ script = ExtResource("1_55jtl")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2053118456]
 texture = ExtResource("1_nl8vy")
 
-[node name="EnemyHealth" type="ProgressBar" parent="Sprite2D" unique_id=793932380]
-offset_left = -79.99999
-offset_top = -179.99998
-offset_right = 87.99999
-offset_bottom = -144.99998
+[node name="EnemyHealth" type="ProgressBar" parent="." unique_id=793932380]
+offset_left = -79.999985
+offset_top = -179.99997
+offset_right = 88.0
+offset_bottom = -144.99997
 offset_transform_enabled = true
 offset_transform_scale = Vector2(3, 3)
 theme_override_constants/outline_size = 5
@@ -33,10 +33,10 @@ value = 100.0
 rounded = true
 show_percentage = false
 
-[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=1788566230]
-scale = Vector2(0.99999994, 0.99999994)
+[node name="Area2D" type="Area2D" parent="." unique_id=1788566230 groups=["enemies"]]
+scale = Vector2(0.9999998, 0.9999998)
 
-[node name="CollisionPolygon2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=1287047454]
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="Area2D" unique_id=1287047454]
 position = Vector2(1.4305107e-06, -1.370906e-05)
 scale = Vector2(0.99999964, 0.99999964)
 shape = SubResource("RectangleShape2D_tgyea")
